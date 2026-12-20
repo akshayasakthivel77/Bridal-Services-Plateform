@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blush & Bloom Bridal Services</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Blush & Bloom</h1>
+<p id="subtitle">Your Dream Wedding Starts Here</p>
+
+<select id="language" onchange="changeLanguage()">
+<option value="en">English</option>
+<option value="ta">தமிழ்</option>
+<option value="hi">हिन्दी</option>
+</select>
+</header>
+
+<nav>
+<a href="#home" id="navHome">Home</a>
+<a href="#services" id="navServices">Services</a>
+<a href="#artists" id="navArtists">Artists</a>
+<a href="#booking" id="navBooking">Booking</a>
+</nav>
+
+<section class="hero" id="home">
+<h2 id="welcome">Find Your Perfect Bridal Team</h2>
+<p id="description">Makeup, Mehndi, Photography and Bridal Services.</p>
+<a href="#services" class="btn" id="explore">Explore Services</a>
+</section>
+
+<section id="services">
+<h2 id="serviceTitle">Our Services</h2>
+<div class="cards">
+<div class="card"><h3 id="makeup">💄 Bridal Makeup</h3></div>
+<div class="card"><h3 id="mehndi">🌿 Mehndi</h3></div>
+<div class="card"><h3 id="photo">📸 Photography</h3></div>
+<div class="card"><h3 id="dress">👗 Bridal Wear</h3></div>
+<div class="card"><h3 id="hair">💇 Hair Styling</h3></div>
+<div class="card"><h3 id="skin">✨ Skincare</h3></div>
+</div>
+</section>
+
+<section id="artists">
+<h2 id="artistTitle">Our Artists</h2>
+<div class="cards">
+<div class="card">
+<h3>Aishwarya Beauty Studio</h3>
+<p>Bridal Makeup</p>
+<p>⭐ 4.9 | ₹8500</p>
+<button onclick="selectArtist('Aishwarya Beauty Studio')">Book Now</button>
+</div>
+
+<div class="card">
+<h3>Malar Mehndi Art</h3>
+<p>Mehndi Design</p>
+<p>⭐ 4.8 | ₹2500</p>
+<button onclick="selectArtist('Malar Mehndi Art')">Book Now</button>
+</div>
+
+<div class="card">
+<h3>FrameStory Photography</h3>
+<p>Photography</p>
+<p>⭐ 4.9 | ₹12000</p>
+<button onclick="selectArtist('FrameStory Photography')">Book Now</button>
+</div>
+</div>
+</section>
+
+<section id="booking">
+<h2 id="bookingTitle">Book Your Appointment</h2>
+
+<form id="bookingForm">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="email" id="email" placeholder="Your Email" required>
+<input type="text" id="artist" placeholder="Artist Name" required>
+<input type="date" id="date" required>
+<button type="submit" id="submit">Submit Booking</button>
+</form>
+
+<p id="bookingStatus"></p>
+</section>
+
+<footer>
+<p>© 2026 Blush & Bloom Bridal Services</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
